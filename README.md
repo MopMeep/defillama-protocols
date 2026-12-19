@@ -7,7 +7,7 @@ Data comes from DefiLlama's public API and is refreshed by a scheduled GitHub Ac
 ## Current snapshot
 
 <!-- STATS:START -->
-- **Snapshot (UTC):** 2026-12-19 05:33:54
+- **Snapshot (UTC):** 2026-12-19 05:34:39
 - **Source:** [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,304 protocols listed
 - **Included:** 1,360 protocols with TVL ≥ $500,000 (7,944 excluded, of which 3,692 have zero or missing TVL)
 - **Combined TVL:** $373.06B (excluding `CEX` entries: $184.61B)

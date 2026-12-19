@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T05:33:54Z",
+  "generated_at": "2026-12-19T05:34:39Z",
   "source_url": "https://api.llama.fi/protocols",
   "fees_url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyFees",
   "revenue_url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue",
-  "min_tvl_usd": 500000,
+  "min_tvl_usd": 500000.0,
   "protocols_listed_by_source": 9304,
   "protocols_included": 1360,
   "protocols_excluded": 7944,

@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-19T05:33:54Z",
+  "source_url": "https://api.llama.fi/protocols",
+  "fees_url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyFees",
+  "revenue_url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue",
+  "min_tvl_usd": 500000,
+  "protocols_listed_by_source": 9304,
+  "protocols_included": 1360,
+  "protocols_excluded": 7944,
+  "protocols_with_zero_or_missing_tvl": 3692,
+  "total_tvl_usd": 373063173026.92,
+  "total_tvl_excluding_cex_usd": 184608545012.76,
+  "median_tvl_usd": 4907646.7,
+  "categories": 61,
+  "chains": 339,
+  "protocols_with_market_cap": 269,
+  "protocols_with_fees_data": 735,
+  "protocols_with_revenue_data": 713,
+  "top_protocol": "Binance CEX",
+  "top_protocol_slug": "binance-cex"
+}

@@ -7,13 +7,13 @@ Data comes from DefiLlama's public API and is refreshed by a scheduled GitHub Ac
 ## Current snapshot
 
 <!-- STATS:START -->
-- **Snapshot (UTC):** 2026-12-28 16:29:22
-- **Source:** [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,370 protocols listed
-- **Included:** 1,349 protocols with TVL ≥ $500,000 (8,021 excluded, of which 3,726 have zero or missing TVL)
-- **Combined TVL:** $377.02B (excluding `CEX` entries: $189.28B)
-- **Median TVL of included protocols:** $5.19M
-- **Coverage:** 61 categories, 339 chains
-- **Protocols with 24h fees / revenue data:** 737 / 714 (blank means not reported, not zero)
+- **Snapshot (UTC):** 2026-12-29 14:56:46
+- **Source:** [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,385 protocols listed
+- **Included:** 1,346 protocols with TVL ≥ $500,000 (8,039 excluded, of which 3,732 have zero or missing TVL)
+- **Combined TVL:** $376.76B (excluding `CEX` entries: $189.27B)
+- **Median TVL of included protocols:** $5.25M
+- **Coverage:** 61 categories, 343 chains
+- **Protocols with 24h fees / revenue data:** 736 / 713 (blank means not reported, not zero)
 <!-- STATS:END -->
 
 ## Top protocols by TVL
@@ -23,31 +23,31 @@ Top 25 of the included protocols. The full, sorted list is in [`data/protocols.c
 <!-- TOP:START -->
 | # | Protocol | Category | TVL | 1d % | 7d % | Chains |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | [Binance CEX](https://defillama.com/protocol/binance-cex) | CEX | $98.53B | -1.73% | +2.92% | 46 |
-| 2 | [OKX](https://defillama.com/protocol/okx) | CEX | $24.73B | -1.48% | +1.92% | 28 |
-| 3 | [Lido Liquid Staking](https://defillama.com/protocol/lido-liquid-staking) | Liquid Staking | $14.91B | -2.76% | +4.73% | 5 |
-| 4 | [Aave V3](https://defillama.com/protocol/aave-v3) | Lending | $12.73B | -2.77% | +4.27% | 21 |
-| 5 | [Bybit](https://defillama.com/protocol/bybit) | CEX | $12.51B | -1.52% | +1.62% | 43 |
-| 6 | [Robinhood](https://defillama.com/protocol/robinhood) | CEX | $10.17B | -2.78% | +6.26% | 9 |
-| 7 | [Bitfinex](https://defillama.com/protocol/bitfinex) | CEX | $9.81B | -1.79% | +5.81% | 24 |
-| 8 | [Morpho Blue](https://defillama.com/protocol/morpho-blue) | Lending | $8.73B | -1.42% | +2.63% | 46 |
-| 9 | [SSV Network](https://defillama.com/protocol/ssv-network) | Staking Pool | $8.22B | -3.86% | +2.95% | 1 |
-| 10 | [LayerZero V2](https://defillama.com/protocol/layerzero-v2) | Bridge | $6.96B | -1.53% | -0.43% | 91 |
-| 11 | [Binance staked ETH](https://defillama.com/protocol/binance-staked-eth) | Liquid Staking | $6.01B | -3.38% | +4.48% | 2 |
-| 12 | [WBTC](https://defillama.com/protocol/wbtc) | Bridge | $5.74B | -2.12% | +8.17% | 1 |
-| 13 | [Hyperliquid Bridge](https://defillama.com/protocol/hyperliquid-bridge) | Bridge | $5.45B | -0.02% | -0.01% | 2 |
-| 14 | [Coinbase Bridge](https://defillama.com/protocol/coinbase-bridge) | Bridge | $5.29B | -3.86% | +197.72% | 5 |
-| 15 | [Ethena USDe](https://defillama.com/protocol/ethena-usde) | Basis Trading | $5.07B | -0.13% | +2.85% | 1 |
-| 16 | [Bitget](https://defillama.com/protocol/bitget) | CEX | $4.62B | -2.08% | +1.77% | 85 |
-| 17 | [Gate](https://defillama.com/protocol/gate) | CEX | $4.58B | -3.56% | +0.30% | 176 |
-| 18 | [Sky Lending](https://defillama.com/protocol/sky-lending) | CDP | $4.53B | -1.51% | +5.43% | 1 |
-| 19 | [Binance Bitcoin](https://defillama.com/protocol/binance-bitcoin) | Bridge | $3.32B | -2.28% | +8.16% | 1 |
-| 20 | [Gemini](https://defillama.com/protocol/gemini) | CEX | $3.25B | -2.52% | +11.87% | 2 |
-| 21 | [EigenCloud](https://defillama.com/protocol/eigencloud) | Restaking | $3.24B | -3.31% | +4.48% | 1 |
-| 22 | [Bitstamp](https://defillama.com/protocol/bitstamp) | CEX | $3.07B | -4.34% | +3.78% | 25 |
-| 23 | [ether.fi Stake](https://defillama.com/protocol/ether.fi-stake) | Liquid Staking | $3.05B | -3.16% | +4.80% | 6 |
-| 24 | [HTX](https://defillama.com/protocol/htx) | CEX | $3.03B | -1.56% | +1.87% | 19 |
-| 25 | [TENET](https://defillama.com/protocol/tenet) | Bridge | $2.93B | -1.91% | -6.57% | 1 |
+| 1 | [Binance CEX](https://defillama.com/protocol/binance-cex) | CEX | $98.40B | +0.18% | +2.63% | 46 |
+| 2 | [OKX](https://defillama.com/protocol/okx) | CEX | $24.54B | -0.89% | +1.08% | 28 |
+| 3 | [Lido Liquid Staking](https://defillama.com/protocol/lido-liquid-staking) | Liquid Staking | $14.90B | +0.86% | +5.10% | 5 |
+| 4 | [Aave V3](https://defillama.com/protocol/aave-v3) | Lending | $12.72B | -0.69% | +5.17% | 21 |
+| 5 | [Bybit](https://defillama.com/protocol/bybit) | CEX | $12.44B | +0.15% | +1.60% | 43 |
+| 6 | [Robinhood](https://defillama.com/protocol/robinhood) | CEX | $10.12B | -0.66% | +6.07% | 9 |
+| 7 | [Bitfinex](https://defillama.com/protocol/bitfinex) | CEX | $9.81B | +0.32% | +3.83% | 24 |
+| 8 | [Morpho Blue](https://defillama.com/protocol/morpho-blue) | Lending | $8.73B | +0.10% | +3.88% | 46 |
+| 9 | [SSV Network](https://defillama.com/protocol/ssv-network) | Staking Pool | $8.30B | +1.24% | +7.02% | 1 |
+| 10 | [LayerZero V2](https://defillama.com/protocol/layerzero-v2) | Bridge | $6.94B | -0.41% | -1.06% | 91 |
+| 11 | [Binance staked ETH](https://defillama.com/protocol/binance-staked-eth) | Liquid Staking | $6.02B | +0.21% | +5.72% | 2 |
+| 12 | [WBTC](https://defillama.com/protocol/wbtc) | Bridge | $5.67B | -1.39% | +6.69% | 1 |
+| 13 | [Hyperliquid Bridge](https://defillama.com/protocol/hyperliquid-bridge) | Bridge | $5.43B | -0.18% | -0.03% | 2 |
+| 14 | [Coinbase Bridge](https://defillama.com/protocol/coinbase-bridge) | Bridge | $5.25B | -2.74% | +195.37% | 5 |
+| 15 | [Ethena USDe](https://defillama.com/protocol/ethena-usde) | Basis Trading | $5.08B | +0.21% | +2.15% | 1 |
+| 16 | [Gate](https://defillama.com/protocol/gate) | CEX | $4.61B | +0.32% | +0.45% | 176 |
+| 17 | [Bitget](https://defillama.com/protocol/bitget) | CEX | $4.58B | -0.83% | +1.93% | 85 |
+| 18 | [Sky Lending](https://defillama.com/protocol/sky-lending) | CDP | $4.54B | -0.67% | +5.77% | 1 |
+| 19 | [Binance Bitcoin](https://defillama.com/protocol/binance-bitcoin) | Bridge | $3.29B | -0.20% | +6.26% | 1 |
+| 20 | [EigenCloud](https://defillama.com/protocol/eigencloud) | Restaking | $3.24B | +0.28% | +5.54% | 1 |
+| 21 | [Gemini](https://defillama.com/protocol/gemini) | CEX | $3.24B | -0.83% | +7.91% | 2 |
+| 22 | [ether.fi Stake](https://defillama.com/protocol/ether.fi-stake) | Liquid Staking | $3.09B | +1.93% | +6.68% | 6 |
+| 23 | [HTX](https://defillama.com/protocol/htx) | CEX | $3.06B | +0.85% | +3.19% | 19 |
+| 24 | [Bitstamp](https://defillama.com/protocol/bitstamp) | CEX | $3.01B | -1.41% | +2.04% | 25 |
+| 25 | [SparkLend](https://defillama.com/protocol/sparklend) | Lending | $2.90B | -0.36% | +5.42% | 2 |
 <!-- TOP:END -->
 
 ## TVL by category
@@ -57,26 +57,26 @@ Top 20 categories. All categories are in [`data/categories.csv`](data/categories
 <!-- CATEGORIES:START -->
 | Category | Protocols | Total TVL | Share | Median TVL | Largest protocol |
 |---|---:|---:|---:|---:|---|
-| CEX | 66 | $187.74B | 49.80% | $60.15M | [Binance CEX](https://defillama.com/protocol/binance-cex) ($98.53B) |
-| Lending | 132 | $39.12B | 10.38% | $5.54M | [Aave V3](https://defillama.com/protocol/aave-v3) ($12.73B) |
-| Bridge | 71 | $39.09B | 10.37% | $18.85M | [LayerZero V2](https://defillama.com/protocol/layerzero-v2) ($6.96B) |
-| Liquid Staking | 118 | $34.51B | 9.15% | $9.95M | [Lido Liquid Staking](https://defillama.com/protocol/lido-liquid-staking) ($14.91B) |
-| Staking Pool | 13 | $9.78B | 2.59% | $15.82M | [SSV Network](https://defillama.com/protocol/ssv-network) ($8.22B) |
-| Dexs | 273 | $9.42B | 2.50% | $2.24M | [Uniswap V3](https://defillama.com/protocol/uniswap-v3) ($1.13B) |
-| Canonical Bridge | 49 | $9.14B | 2.42% | $16.80M | [Arbitrum Bridge](https://defillama.com/protocol/arbitrum-bridge) ($2.50B) |
-| Risk Curators | 57 | $8.55B | 2.27% | $12.80M | [Sentora Curator](https://defillama.com/protocol/sentora-curator) ($2.68B) |
-| Onchain Capital Allocator | 46 | $7.73B | 2.05% | $18.88M | [Veda](https://defillama.com/protocol/veda) ($1.32B) |
-| Basis Trading | 27 | $7.64B | 2.03% | $26.23M | [Ethena USDe](https://defillama.com/protocol/ethena-usde) ($5.07B) |
-| CDP | 37 | $5.94B | 1.58% | $2.64M | [Sky Lending](https://defillama.com/protocol/sky-lending) ($4.53B) |
-| Yield | 94 | $3.47B | 0.92% | $2.90M | [Spark Savings](https://defillama.com/protocol/spark-savings) ($1.58B) |
-| Restaking | 10 | $3.42B | 0.91% | $6.73M | [EigenCloud](https://defillama.com/protocol/eigencloud) ($3.24B) |
-| RWA | 45 | $2.26B | 0.60% | $6.16M | [Huma](https://defillama.com/protocol/huma) ($428.16M) |
-| Derivatives | 52 | $1.59B | 0.42% | $4.35M | [Jupiter Perpetual Exchange](https://defillama.com/protocol/jupiter-perpetual-exchange) ($546.65M) |
-| Yield Aggregator | 38 | $922.86M | 0.24% | $4.75M | [CIAN Yield Layer](https://defillama.com/protocol/cian-yield-layer) ($283.25M) |
-| Liquid Restaking | 12 | $562.97M | 0.15% | $8.70M | [Kelp](https://defillama.com/protocol/kelp) ($420.03M) |
-| Privacy | 9 | $541.39M | 0.14% | $1.82M | [Tornado Cash](https://defillama.com/protocol/tornado-cash) ($355.33M) |
-| Chain | 11 | $472.39M | 0.13% | $9.85M | [Fraxtal](https://defillama.com/protocol/fraxtal) ($174.71M) |
-| CDP Manager | 2 | $442.24M | 0.12% | $221.12M | [Defi Saver Asset Management](https://defillama.com/protocol/defi-saver-asset-management) ($436.36M) |
+| CEX | 65 | $187.50B | 49.77% | $68.28M | [Binance CEX](https://defillama.com/protocol/binance-cex) ($98.40B) |
+| Lending | 131 | $39.05B | 10.36% | $5.64M | [Aave V3](https://defillama.com/protocol/aave-v3) ($12.72B) |
+| Bridge | 70 | $38.89B | 10.32% | $19.09M | [LayerZero V2](https://defillama.com/protocol/layerzero-v2) ($6.94B) |
+| Liquid Staking | 118 | $34.55B | 9.17% | $8.83M | [Lido Liquid Staking](https://defillama.com/protocol/lido-liquid-staking) ($14.90B) |
+| Staking Pool | 13 | $9.86B | 2.62% | $15.83M | [SSV Network](https://defillama.com/protocol/ssv-network) ($8.30B) |
+| Dexs | 274 | $9.48B | 2.52% | $2.23M | [Uniswap V3](https://defillama.com/protocol/uniswap-v3) ($1.13B) |
+| Canonical Bridge | 49 | $9.21B | 2.45% | $16.88M | [Arbitrum Bridge](https://defillama.com/protocol/arbitrum-bridge) ($2.49B) |
+| Risk Curators | 57 | $8.55B | 2.27% | $12.86M | [Sentora Curator](https://defillama.com/protocol/sentora-curator) ($2.68B) |
+| Onchain Capital Allocator | 46 | $7.73B | 2.05% | $18.89M | [Veda](https://defillama.com/protocol/veda) ($1.33B) |
+| Basis Trading | 27 | $7.65B | 2.03% | $26.23M | [Ethena USDe](https://defillama.com/protocol/ethena-usde) ($5.08B) |
+| CDP | 37 | $5.94B | 1.58% | $2.64M | [Sky Lending](https://defillama.com/protocol/sky-lending) ($4.54B) |
+| Yield | 94 | $3.47B | 0.92% | $2.92M | [Spark Savings](https://defillama.com/protocol/spark-savings) ($1.58B) |
+| Restaking | 10 | $3.43B | 0.91% | $6.69M | [EigenCloud](https://defillama.com/protocol/eigencloud) ($3.24B) |
+| RWA | 45 | $2.26B | 0.60% | $6.16M | [Huma](https://defillama.com/protocol/huma) ($428.23M) |
+| Derivatives | 52 | $1.59B | 0.42% | $4.41M | [Jupiter Perpetual Exchange](https://defillama.com/protocol/jupiter-perpetual-exchange) ($548.73M) |
+| Yield Aggregator | 38 | $915.91M | 0.24% | $4.75M | [CIAN Yield Layer](https://defillama.com/protocol/cian-yield-layer) ($282.78M) |
+| Liquid Restaking | 12 | $565.28M | 0.15% | $8.77M | [Kelp](https://defillama.com/protocol/kelp) ($423.16M) |
+| Privacy | 9 | $535.79M | 0.14% | $1.86M | [Tornado Cash](https://defillama.com/protocol/tornado-cash) ($350.65M) |
+| Chain | 11 | $466.68M | 0.12% | $10.18M | [Fraxtal](https://defillama.com/protocol/fraxtal) ($168.43M) |
+| CDP Manager | 2 | $442.39M | 0.12% | $221.19M | [Defi Saver Asset Management](https://defillama.com/protocol/defi-saver-asset-management) ($436.50M) |
 <!-- CATEGORIES:END -->
 
 ## Files

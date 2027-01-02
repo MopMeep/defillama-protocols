@@ -1,62 +1,62 @@
 category,protocol_count,total_tvl_usd,share_of_total_tvl_pct,median_tvl_usd,top_protocol,top_protocol_slug,top_protocol_tvl_usd
-CEX,64,189802288561.44,49.63,55270706.77,Binance CEX,binance-cex,99962159173.77
-Lending,131,39863081543.04,10.42,5524447.67,Aave V3,aave-v3,12783774004.60
-Bridge,69,39098004489.56,10.22,18734199.80,LayerZero V2,layerzero-v2,6922305151.15
-Liquid Staking,119,35818490203.53,9.37,8707830.71,Lido Liquid Staking,lido-liquid-staking,15465444508.92
-Staking Pool,13,10313589085.70,2.70,16208130.82,SSV Network,ssv-network,8616870264.54
-Dexs,269,9509792939.66,2.49,2331257.41,Uniswap V3,uniswap-v3,1154875562.75
-Canonical Bridge,50,9222466367.83,2.41,14456150.63,Arbitrum Bridge,arbitrum-bridge,2561869497.71
-Risk Curators,57,8595757636.62,2.25,12853329.49,Sentora Curator,sentora-curator,2714609371.41
-Onchain Capital Allocator,46,8120895875.48,2.12,18930684.71,Spark Liquidity Layer,spark-liquidity-layer,1388191640.46
-Basis Trading,27,7657483852.73,2.00,26265818.51,Ethena USDe,ethena-usde,5078023030.21
-CDP,37,6002788999.31,1.57,2757949.61,Sky Lending,sky-lending,4603296175.10
-Restaking,10,3563412358.10,0.93,8139684.87,EigenCloud,eigencloud,3378774367.98
-Yield,94,3470803397.76,0.91,2946866.69,Spark Savings,spark-savings,1577595431.92
-RWA,46,2260534260.47,0.59,6298812.40,Huma,huma,418726343.04
-Derivatives,51,1585371083.94,0.41,4779851.98,Jupiter Perpetual Exchange,jupiter-perpetual-exchange,559744333.84
-Yield Aggregator,39,942750619.16,0.25,4279888.47,CIAN Yield Layer,cian-yield-layer,287165022.78
-Liquid Restaking,12,591270575.33,0.15,9183427.35,Kelp,kelp,442482992.96
-Privacy,9,552528360.55,0.14,2498753.28,Tornado Cash,tornado-cash,367393731.31
-Chain,11,470743626.52,0.12,10120223.05,Fraxtal,fraxtal,164701947.03
-CDP Manager,2,460957892.32,0.12,230478946.16,Defi Saver Asset Management,defi-saver-asset-management,454830515.83
-Restaked BTC,3,348913479.14,0.09,134860242.81,GTBTC,gtbtc,171181675.01
-Farm,16,346976628.18,0.09,2878798.59,Stellar DeFi Hub,stellar-defi-hub,198090445.71
-Crypto Card Issuer,3,342936697.13,0.09,45936567.36,EtherFi Cash Liquid,etherfi-cash-liquid,269609452.55
-Stablecoin Issuer,3,332076279.83,0.09,41160969.88,M0,m0,280847410.94
-Cross Chain Bridge,10,242227557.54,0.06,6922137.30,Stargate V2,stargate-v2,78900186.94
-Prediction Market,13,230691173.24,0.06,1208729.55,Polymarket International,polymarket-international,211480178.00
-OTC Marketplace,2,212435794.37,0.06,106217897.19,Figure Markets Exchange,figure-markets-exchange,211878761.99
-Stablecoin Wrapper,5,211422232.69,0.06,13600407.33,Saturn,saturn,133939852.80
-Leveraged Farming,6,186106052.47,0.05,12665280.85,3F,3f,92144926.77
-Token Locker,7,176016875.91,0.05,16127231.58,UNCX Network V2,uncx-network-v2,93357448.56
-Launchpad,16,166811337.41,0.04,1786008.65,PinkSale,pinksale,114752119.07
-Collateral Markets,1,163730176.91,0.04,163730176.91,Symbiotic,symbiotic,163730176.91
-Decentralized BTC,5,163251592.51,0.04,5441517.63,tBTC,tbtc,137200335.85
-Payments,7,160980871.11,0.04,2202678.95,Lightning Network,lightning-network,144654212.96
-Options,4,160552119.23,0.04,3102081.07,Derive V3 Options,derive-v3-options,153778425.33
-Liquidity Manager,14,156175242.56,0.04,3574226.04,Kamino Liquidity,kamino-liquidity,52561635.10
-Anchor BTC,5,135348441.16,0.04,19803854.22,Bedrock uniBTC,bedrock-unibtc,79559268.62
-Indexes,9,130122234.72,0.03,7512919.40,SoSoValue Indexes,sosovalue-indexes,64548802.73
-Insurance,6,126028988.39,0.03,3240690.40,Nexus Mutual Insurance,nexus-mutual-insurance,72206341.75
-Uncollateralized Lending,4,118515544.80,0.03,3838644.75,3Jane Lending,3jane-lending,109768254.30
-CeDeFi,4,93720769.84,0.02,12757981.57,Doppler Finance,doppler-finance,67131067.09
-Dual-Token Stablecoin,5,68189179.27,0.02,12840836.16,fx Protocol,fx-protocol,29043732.47
-Governance Incentives,3,46055204.50,0.01,5876753.33,Mezo Earn,mezo-earn,38441248.90
-Decentralized AI,2,43118999.06,0.01,21559499.53,Chutes,chutes,28025235.75
-DOR,1,41615653.11,0.01,41615653.11,Treehouse Protocol,treehouse-protocol,41615653.11
-Synthetics,5,39314990.11,0.01,2886724.04,Alchemix V3,alchemix-v3,30234867.27
-Options Vault,4,34251064.39,0.01,1764537.71,Rysk V12,rysk-v12,29848015.43
-Algo-Stables,2,22624926.59,0.01,11312463.29,Frax,frax,21137822.43
-AI Agents,2,14412859.17,0.00,7206429.58,Zyfai,zyfai,8784071.93
-Collateral Management,2,11274504.79,0.00,5637252.39,Anvil,anvil,10330747.21
-NFT Marketplace,3,9842823.13,0.00,1373423.01,Blur Bids,blur-bids,7625542.04
-Reserve Currency,2,6564431.14,0.00,3282215.57,The Idols,the-idols,4363934.01
-Interest Rate Derivatives,1,4768199.03,0.00,4768199.03,Boros,boros,4768199.03
-NFT Lending,1,3259312.66,0.00,3259312.66,Gondi V3,gondi-v3,3259312.66
-Yield Lottery,3,2685343.89,0.00,781994.38,PoolTogether V3,pooltogether-v3,1194357.26
-DEX Aggregator,1,2057177.01,0.00,2057177.01,1inch Swap,1inch-swap,2057177.01
-Luck Games,2,1806407.35,0.00,903203.68,EtherFlip,etherflip,1217149.56
-NFT Automated Strategies,1,1717030.08,0.00,1717030.08,TokenWorks,tokenworks,1717030.08
-SoFi,1,1443039.54,0.00,1443039.54,friend.tech V1,friend.tech-v1,1443039.54
-Liquidations,1,661521.00,0.00,661521.00,B.Protocol,b.protocol,661521.00
-Gamified Mining,1,548581.56,0.00,548581.56,Sat Rush,sat-rush,548581.56
+CEX,64,183546590849.55,49.64,61137105.22,Binance CEX,binance-cex,96870762690.34
+Lending,128,38445571009.82,10.40,5477210.98,Aave V3,aave-v3,12232717244.12
+Bridge,69,37881774384.96,10.24,18692952.08,LayerZero V2,layerzero-v2,6823142436.95
+Liquid Staking,117,34117823140.93,9.23,10311770.22,Lido Liquid Staking,lido-liquid-staking,14781243515.13
+Staking Pool,13,9735997764.14,2.63,15263542.92,SSV Network,ssv-network,8117993025.44
+Dexs,264,9218487986.72,2.49,2297489.86,Uniswap V3,uniswap-v3,1105189286.50
+Canonical Bridge,50,8834229176.64,2.39,14154925.62,Arbitrum Bridge,arbitrum-bridge,2452582263.50
+Risk Curators,57,8477536283.08,2.29,12615325.34,Sentora Curator,sentora-curator,2697372527.05
+Onchain Capital Allocator,46,8033394258.22,2.17,18687212.50,Spark Liquidity Layer,spark-liquidity-layer,1400439464.48
+Basis Trading,27,7632078203.38,2.06,26211425.80,Ethena USDe,ethena-usde,5068166100.54
+CDP,37,5927500426.06,1.60,2586362.94,Sky Lending,sky-lending,4554501725.39
+Yield,94,3444527147.30,0.93,2665568.25,Spark Savings,spark-savings,1580488401.54
+Restaking,10,3347527200.06,0.91,8039079.27,EigenCloud,eigencloud,3171593063.50
+RWA,45,2257544479.95,0.61,6165854.33,Huma,huma,417182883.69
+Derivatives,52,1559498570.89,0.42,4387124.76,Jupiter Perpetual Exchange,jupiter-perpetual-exchange,536964248.51
+Yield Aggregator,37,922858777.92,0.25,5279179.30,CIAN Yield Layer,cian-yield-layer,281514752.68
+Liquid Restaking,12,559799018.36,0.15,8691457.45,Kelp,kelp,418037257.68
+Privacy,9,525339524.52,0.14,2288556.68,Tornado Cash,tornado-cash,343046399.92
+Chain,11,450654152.50,0.12,9648377.14,Fraxtal,fraxtal,164821532.37
+CDP Manager,2,437463837.06,0.12,218731918.53,Defi Saver Asset Management,defi-saver-asset-management,431646266.60
+Farm,16,340296732.33,0.09,2716231.46,Stellar DeFi Hub,stellar-defi-hub,198085528.55
+Crypto Card Issuer,3,337599302.56,0.09,45523821.88,EtherFi Cash Liquid,etherfi-cash-liquid,264893132.11
+Restaked BTC,3,331983431.63,0.09,127798096.47,GTBTC,gtbtc,163196566.55
+Stablecoin Issuer,3,330294469.26,0.09,41775939.96,M0,m0,278448335.63
+Cross Chain Bridge,10,236840189.80,0.06,6802711.77,Stargate V2,stargate-v2,78182813.36
+Prediction Market,13,235940446.50,0.06,1140024.32,Polymarket International,polymarket-international,216994417.07
+Stablecoin Wrapper,5,210354727.10,0.06,13571354.23,Saturn,saturn,133167156.04
+OTC Marketplace,2,199242338.25,0.05,99621169.13,Figure Markets Exchange,figure-markets-exchange,198691276.65
+Leveraged Farming,6,178150523.15,0.05,11755026.86,3F,3f,92145050.60
+Token Locker,7,168121938.65,0.05,15399608.89,UNCX Network V2,uncx-network-v2,88819236.58
+Launchpad,16,161779945.85,0.04,1683962.77,PinkSale,pinksale,111291182.06
+Options,4,155905122.28,0.04,2960718.16,Derive V3 Options,derive-v3-options,149442881.87
+Decentralized BTC,5,154890441.97,0.04,5130709.12,tBTC,tbtc,130093008.63
+Collateral Markets,1,153494985.84,0.04,153494985.84,Symbiotic,symbiotic,153494985.84
+Payments,7,152998316.85,0.04,2176596.03,Lightning Network,lightning-network,136922967.04
+Liquidity Manager,14,152420389.90,0.04,3447836.77,Kamino Liquidity,kamino-liquidity,51738306.98
+Anchor BTC,4,128018134.87,0.03,25053905.10,Bedrock uniBTC,bedrock-unibtc,75610687.28
+Indexes,9,124679199.95,0.03,7000845.78,SoSoValue Indexes,sosovalue-indexes,61045140.46
+Insurance,6,121675381.69,0.03,3135150.61,Nexus Mutual Insurance,nexus-mutual-insurance,69493555.93
+Uncollateralized Lending,4,117806344.59,0.03,3505076.83,3Jane Lending,3jane-lending,109729537.41
+CeDeFi,4,90538713.38,0.02,12451543.50,Doppler Finance,doppler-finance,64561886.77
+Dual-Token Stablecoin,5,65337479.29,0.02,12184203.48,fx Protocol,fx-protocol,27954197.81
+Governance Incentives,3,44248469.59,0.01,5622434.81,Mezo Earn,mezo-earn,36888832.50
+Decentralized AI,2,40594464.37,0.01,20297232.18,Chutes,chutes,26318274.65
+DOR,1,39240676.30,0.01,39240676.30,Treehouse Protocol,treehouse-protocol,39240676.30
+Options Vault,4,38720128.60,0.01,1682583.20,Rysk V12,rysk-v12,34482763.69
+Synthetics,5,37861984.34,0.01,2779760.33,Alchemix V3,alchemix-v3,29148974.58
+Algo-Stables,2,22000499.36,0.01,11000249.68,Frax,frax,20638301.62
+AI Agents,2,13887197.53,0.00,6943598.76,Zyfai,zyfai,8566875.19
+Collateral Management,2,10530766.42,0.00,5265383.21,Anvil,anvil,9636576.08
+NFT Marketplace,3,9285805.82,0.00,1298009.25,Blur Bids,blur-bids,7198544.92
+Reserve Currency,2,6340067.37,0.00,3170033.69,The Idols,the-idols,4139584.71
+Interest Rate Derivatives,1,4591276.29,0.00,4591276.29,Boros,boros,4591276.29
+NFT Lending,1,3156175.74,0.00,3156175.74,Gondi V3,gondi-v3,3156175.74
+Yield Lottery,3,2652296.73,0.00,761675.66,PoolTogether V3,pooltogether-v3,1181629.55
+DEX Aggregator,1,1956690.84,0.00,1956690.84,1inch Swap,1inch-swap,1956690.84
+Luck Games,2,1696629.27,0.00,848314.63,EtherFlip,etherflip,1151611.44
+NFT Automated Strategies,1,1633288.21,0.00,1633288.21,TokenWorks,tokenworks,1633288.21
+SoFi,1,1358391.92,0.00,1358391.92,friend.tech V1,friend.tech-v1,1358391.92
+Liquidations,1,660052.88,0.00,660052.88,B.Protocol,b.protocol,660052.88
+Gamified Mining,1,530349.71,0.00,530349.71,Sat Rush,sat-rush,530349.71
